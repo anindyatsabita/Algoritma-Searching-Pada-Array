@@ -9,6 +9,6 @@ Proyek Mata Kuliah Struktur Data dan Algoritma dengan membahas konsep, mekanisme
 |:---:|---|---|
 | 01 | Aura Alifia Maulana | 1251420004 |
 | 02 | Anindya Tsabita Alkalifa Zaen | 1251420083 |
-| 03 | Nabila Ghaida Sigit | 12514020092 |
+| 03 | Nabila Ghaida Sigit | 1251420092 |
 | 04 | Najwaturrohmah | 1251420138 |
 | 05 | Ratu Ayu Rania Rachmany Sasrawiguna | 1251420140 |
